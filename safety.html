@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Safety · Tracking the Frontier</title>
+  <meta name="description" content="What AI developers commit to before release, documented incidents, and new AI laws around the world.">
+  <meta property="og:title" content="Safety · Tracking the Frontier">
+  <meta property="og:description" content="What AI developers commit to before release, documented incidents, and new AI laws around the world.">
+  <meta property="og:url" content="https://trackingthefrontier.com/safety.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="safety" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>Safety &amp; governance</h1>
+      <p>Is oversight keeping pace? What developers commit to, what's going wrong, and what's becoming law.</p>
+    </header>
+
+    <section id="safety" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Before release</h2></div>
+        <p class="section-sub">Safety practices of nine AI developers, as assessed by the Future of Life Institute's AI Safety Index (Summer 2026). We report their assessment; we don't rate labs ourselves.</p>
+      </div>
+      <div class="table-scroll"><table class="practice-table" id="practice-table"></table></div>
+      <p class="legend-row">
+        <span><span class="cell s-yes"></span>Yes</span>
+        <span><span class="cell s-partial"></span>Partial</span>
+        <span><span class="cell s-no"></span>No</span>
+        <span><span class="cell s-unknown"></span>Not disclosed</span>
+        <span>Source <span id="practice-src"></span></span>
+      </p>
+    </section>
+
+    <div class="safety-grid">
+      <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Incidents</h2></div>
+        <p class="section-sub">Documented AI incidents per year.</p>
+      </div>
+        <div id="incident-chart"></div>
+        <p class="note">Source <span id="incident-src"></span>. <span class="lv-plain">More reports can mean more harm, or just more attention.</span><span class="lv-expert">Reporting effort drives much of the trend; treat as a lower bound.</span></p>
+      </section>
+      <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>New rules</h2></div>
+        
+      </div>
+        <ul class="policy-list" id="policy-list"></ul>
+      </section>
+    </div>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

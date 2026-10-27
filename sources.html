@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sources · Tracking the Frontier</title>
+  <meta name="description" content="Every source cited on Tracking the Frontier, grouped by how much we trust it, and how to cite us.">
+  <meta property="og:title" content="Sources · Tracking the Frontier">
+  <meta property="og:description" content="Every source cited on Tracking the Frontier, grouped by how much we trust it, and how to cite us.">
+  <meta property="og:url" content="https://trackingthefrontier.com/sources.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="sources" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>Sources</h1>
+      <p>Everything we cite across the site, grouped by trust tier.</p>
+    </header>
+
+    <section class="section">
+      <div class="sources-grid">
+        <div id="all-sources"></div>
+        <aside class="cite-box">
+          <h3>Cite this site</h3>
+          <div class="seg" role="group" aria-label="Citation format">
+            <button type="button" data-cite-fmt="apa" aria-pressed="true">APA</button>
+            <button type="button" data-cite-fmt="bibtex" aria-pressed="false">BibTeX</button>
+          </div>
+          <pre class="cite-text" id="cite-text"></pre>
+          <button type="button" class="btn" id="cite-copy">Copy</button>
+          <p class="note">Text and charts are available under CC BY 4.0. See <a class="link" href="terms.html">terms</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

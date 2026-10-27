@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Tracking the Frontier</title>
+  <meta name="description" content="Award-winning AI papers explained in plain language and for researchers, the conference calendar, and new work from university labs.">
+  <meta property="og:title" content="Research · Tracking the Frontier">
+  <meta property="og:description" content="Award-winning AI papers explained in plain language and for researchers, the conference calendar, and new work from university labs.">
+  <meta property="og:url" content="https://trackingthefrontier.com/research.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="research" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>Research</h1>
+      <p>Award-winning papers, each explained twice. Switch to Researcher mode for methods and caveats.</p>
+    </header>
+
+    <section id="research" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>From the conferences</h2></div>
+        
+      </div>
+      <div class="research-grid">
+        <div>
+          <div class="filters"><div class="filter-row"><span class="filter-label">Venue</span><div class="chips" id="venue-chips"></div></div></div>
+          <div class="paper-list" id="paper-list"></div>
+        </div>
+        <aside class="research-side">
+          <h3>Conference calendar</h3>
+          <div class="chips" id="area-chips"></div>
+          <ul class="conf-list" id="conf-list"></ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="labs" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>From university labs</h2></div>
+        
+      </div>
+      <div class="research-grid">
+        <div>
+          <div class="filters"><div class="filter-row"><span class="filter-label">Lab</span><div class="chips" id="lab-chips"></div></div></div>
+          <div class="paper-list" id="academia-list"></div>
+        </div>
+        <aside class="research-side">
+          <h3>Labs we follow</h3>
+          <ul class="lab-dir" id="lab-dir"></ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

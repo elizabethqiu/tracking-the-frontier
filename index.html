@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tracking the Frontier</title>
+  <meta name="description" content="A public record of AI as it leaves the screen: how fast it's moving, where it's being used, and whether safety is keeping up.">
+  <meta property="og:title" content="Tracking the Frontier">
+  <meta property="og:description" content="A public record of AI as it leaves the screen: how fast it's moving, where it's being used, and whether safety is keeping up.">
+  <meta property="og:url" content="https://trackingthefrontier.com/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="home" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <section class="hero">
+      <h1>To pace the frontier, <em>you have to be close to&nbsp;it.</em></h1>
+      <p class="hero-lede">A public record of how fast AI is moving, where it's showing up in the world, and whether safety is keeping up. Every number sourced.</p>
+    </section>
+
+    <section id="pace" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>From years to weeks</h2><a class="see-all" href="trends.html">More charts →</a></div>
+        <p class="section-sub">The inputs to AI are growing by orders of magnitude, and the wait between frontier models has shrunk from years to weeks.</p>
+      </div>
+      <div class="pace-stats" id="pace-stats"></div>
+      <figure class="figure">
+        <figcaption class="chart-head"><h3>Time between frontier model releases</h3><span class="chart-meta" id="pace-meta"></span></figcaption>
+        <div id="pace-fig"></div>
+        <p class="note" id="pace-note"></p>
+      </figure>
+    </section>
+
+    <section id="vitals" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Vitals</h2></div>
+        <p class="section-sub">Six numbers worth watching.</p>
+      </div>
+      <div class="vitals-grid" id="vitals-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Go deeper</h2></div>
+        
+      </div>
+      <div class="explore" id="explore"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>From the blog</h2><a class="see-all" href="blog/index.html">All posts →</a></div>
+        
+      </div>
+      <div class="post-list" id="post-list" data-limit="2"></div>
+    </section>
+
+    <section class="section">
+      <div class="subscribe">
+        <div>
+          <h2>The monthly digest</h2>
+          <p>One email a month: what changed, what it means, what to read.</p>
+        </div>
+        <form class="sub-form" onsubmit="event.preventDefault(); this.querySelector('button').textContent = 'Thanks';">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="you@example.com" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+          <small>We only use your email to send the digest. Unsubscribe anytime. <a href="privacy.html">Privacy</a></small>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

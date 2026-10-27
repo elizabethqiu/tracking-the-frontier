@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Introducing Tracking the Frontier</title>
+  <meta name="description" content="Why we built a public dashboard for AI as it leaves the screen, what's on it, and the standards we hold ourselves to.">
+  <meta property="og:title" content="Introducing Tracking the Frontier">
+  <meta property="og:description" content="To pace the frontier, you have to be close to it.">
+  <meta property="og:url" content="https://trackingthefrontier.com/blog/introducing-tracking-the-frontier.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+  <script>
+    try { var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t; var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l; } catch (e) {}
+  </script>
+</head>
+<body data-page="blog" data-root="../">
+  <div id="shell-top"></div>
+
+  <main class="wrap">
+    <article class="article">
+      <p class="article-meta"><a href="../index.html#blog">Blog</a> · Announcement · <time datetime="2026-10-26">October 26, 2026</time></p>
+      <h1>Introducing Tracking the Frontier</h1>
+      <p class="article-dek">To pace the frontier, you have to be close to it. Today, October 26, 2026, we're launching a public dashboard for AI as it leaves the screen.</p>
+
+      <div class="article-body">
+        <p><a href="https://pacingthefrontier.com">Pacing the Frontier</a> argued that the world lacks the technical and governance tools to deliberately pace frontier AI, and called for an international effort to build them.<sup class="cite"><a href="#fn-1">1</a></sup> Whatever you think of that argument, it rests on a simpler one: you can't pace, steer or slow down something you can't see clearly.</p>
+
+        <p>Today most people see AI through two windows: product launches and headlines. Neither tells you how fast things are actually moving, where AI is already working in the physical world, or whether safety and governance are keeping up. Tracking the Frontier is our attempt at a third window.</p>
+
+        <h2>Why now</h2>
+        <p>The pace has changed by orders of magnitude, not percentages:</p>
+        <ul class="stat-list">
+          <li><b>5×</b><span>more computing power every year goes into training the biggest language models, a doubling roughly every five months since 2020.<sup class="cite"><a href="#fn-2">2</a></sup></span></li>
+          <li><b>~3 months</b><span>is now how long it takes for the length of task an AI agent can finish on its own to double, down from about seven months over the longer history.<sup class="cite"><a href="#fn-3">3</a></sup></span></li>
+          <li><b>280×</b><span>cheaper: the fall in the cost of running an AI at the level of the original ChatGPT model in under two years.<sup class="cite"><a href="#fn-4">4</a></sup></span></li>
+          <li><b>33 months → days</b><span>OpenAI took 33 months to go from GPT-3 to GPT-4. In 2026, the leading labs ship new flagship models weeks apart, sometimes days.<sup class="cite"><a href="#fn-5">5</a></sup></span></li>
+        </ul>
+        <p>Tests designed to stay hard for years are now beaten within months.<sup class="cite"><a href="#fn-6">6</a></sup> Meanwhile AI is leaving the screen: Waymo reports more than 500,000 driverless rides a week,<sup class="cite"><a href="#fn-7">7</a></sup> and documented AI incidents rose 55% in a year.<sup class="cite"><a href="#fn-6">6</a></sup> Policy, research and public understanding all run on slower clocks. That gap is what we track.</p>
+
+        <h2>Who it's for</h2>
+        <ul>
+          <li><b>The curious public, anywhere in the world.</b> What AI can actually do for you today, what the catch is, and how to protect yourself, with no jargon and no hype.</li>
+          <li><b>Researchers outside the frontier of their own field.</b> A single, sourced digest of capabilities, deployment, safety and the papers worth knowing from NeurIPS, ICML, ICLR, CVPR, CoRL, IASEAI and beyond.</li>
+          <li><b>Policymakers, journalists and educators</b> who need numbers they can cite and trace back to a primary source.</li>
+        </ul>
+
+        <h2>What's on it</h2>
+        <ul>
+          <li><b><a href="../index.html#pace">From years to weeks</a>:</b> how much faster the inputs to AI are growing, and how much faster new frontier models are arriving.</li>
+          <li><b><a href="../index.html#vitals">Vitals</a>:</b> six headline indicators, from agent task length to driverless miles to AI laws in force.</li>
+          <li><b><a href="../map.html">The frontier map</a>:</b> eight fields, each placed on a track from research to everyday use.</li>
+          <li><b><a href="../for-you.html">What's in it for you</a>:</b> everyday applications, each paired with its catch, plus field notes that put hopeful and cautionary stories side by side.</li>
+          <li><b><a href="../safety.html">Safety &amp; governance</a>:</b> what developers commit to before release, incidents in the world, and the laws taking effect.</li>
+          <li><b><a href="../research.html">Research</a>:</b> conference papers and university lab releases, each explained twice.</li>
+          <li><b><a href="../timeline.html">The timeline</a>:</b> every event we log, by month or by field, each with its source.</li>
+        </ul>
+        <p>A <b>Plain / Researcher</b> switch at the top of every page changes what you see: plain-language explanations and "what it means for you" in one mode; methods, benchmarks, uncertainty and evidence quality in the other.</p>
+
+        <h2>Our standards</h2>
+        <p>A dashboard is only as good as its sources. We hold ourselves to a few rules:</p>
+        <ul>
+          <li><b>Primary sources first.</b> A news story tells us where to look; the dataset, filing or paper is the evidence.</li>
+          <li><b>Every number is labelled</b> as measured, estimated, or self-reported by the company that benefits.</li>
+          <li><b>Two independent sources</b> for anything that isn't from a primary document.</li>
+          <li><b>Interested parties are quoted, not trusted.</b> That applies to every AI developer equally.</li>
+          <li><b>Balance by design, not false balance.</b> Hopeful and cautionary stories are paired, but each must stand on its own evidence.</li>
+          <li><b>Corrections are public</b> and dated. We don't edit silently.</li>
+        </ul>
+
+        <h2>What we're not</h2>
+        <p>We're not a leaderboard, and we don't rank labs on who's winning. We don't advocate going faster or slower. Our job is to make the frontier visible, so that whatever choices get made, they get made with better information.</p>
+
+        <h2>Help us get it right</h2>
+        <p>Research and drafting for the site are assisted by AI tools; a human editor reviews every item and holds editorial responsibility for what we publish. This is version one. Some figures still need a better source, and our coverage outside North America and Europe needs to grow. If you spot an error, know a source we should use, or have a story from your part of the world, <a href="mailto:hello@trackingthefrontier.com">tell us</a>. You can also <a href="../index.html">get the monthly digest</a>.</p>
+      </div>
+
+      <footer class="article-notes">
+        <h2>Sources</h2>
+        <ol id="fn-list">
+          <li id="fn-1">Pacing the Frontier. Statement. <a href="https://pacingthefrontier.com">pacingthefrontier.com</a></li>
+          <li id="fn-2">Epoch AI. Trends in Artificial Intelligence. <a href="https://epoch.ai/trends">epoch.ai/trends</a> (accessed Oct 26, 2026)</li>
+          <li id="fn-3">METR. Time Horizon 1.1 (Jan 29, 2026). <a href="https://metr.org/blog/2026-01-29-time-horizon-1-1/">metr.org/blog/2026-01-29-time-horizon-1-1</a></li>
+          <li id="fn-4">Stanford HAI. AI Index Report 2025. <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report">hai.stanford.edu/ai-index/2025-ai-index-report</a></li>
+          <li id="fn-5">Epoch AI. Notable AI Models dataset (GPT-3: May 28, 2020; GPT-4: Mar 2023). <a href="https://epoch.ai/data/notable-ai-models">epoch.ai/data/notable-ai-models</a></li>
+          <li id="fn-6">Stanford HAI. AI Index Report 2026 (Apr 2026). <a href="https://hai.stanford.edu/ai-index/2026-ai-index-report">hai.stanford.edu/ai-index/2026-ai-index-report</a></li>
+          <li id="fn-7">Waymo. Sustainability at Waymo (company-reported). <a href="https://waymo.com/sustainability/">waymo.com/sustainability</a></li>
+        </ol>
+      </footer>
+    </article>
+  </main>
+
+  <div id="shell-bottom"></div>
+  <script src="../data.js"></script>
+  <script src="../app.js"></script>
+</body>
+</html>

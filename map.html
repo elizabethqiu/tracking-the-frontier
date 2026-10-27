@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The map · Tracking the Frontier</title>
+  <meta name="description" content="Where each field of AI sits between the lab and everyday life, and what's leaving the screen.">
+  <meta property="og:title" content="The map · Tracking the Frontier">
+  <meta property="og:description" content="Where each field of AI sits between the lab and everyday life, and what's leaving the screen.">
+  <meta property="og:url" content="https://trackingthefrontier.com/map.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="map" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>The frontier map</h1>
+      <p>Eight fields, each placed between the research lab and everyday life.</p>
+    </header>
+
+    <section id="map" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Fields</h2></div>
+        
+      </div>
+      <div class="domain-table" id="domain-table"></div>
+    </section>
+
+    <section id="offscreen" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Leaving the screen</h2></div>
+        <p class="section-sub">AI in the physical world, sorted by how real it is today.</p>
+      </div>
+      <div class="pipeline" id="pipeline"></div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

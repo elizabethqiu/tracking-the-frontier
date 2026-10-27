@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trends · Tracking the Frontier</title>
+  <meta name="description" content="Interactive charts of AI's growth: training compute, training cost, agent task length and release cadence, from Epoch AI and METR data.">
+  <meta property="og:title" content="Trends · Tracking the Frontier">
+  <meta property="og:description" content="Interactive charts of AI's growth: training compute, training cost, agent task length and release cadence, from Epoch AI and METR data.">
+  <meta property="og:url" content="https://trackingthefrontier.com/trends.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="trends" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>Trends</h1>
+      <p>How fast the inputs and capabilities are growing. Drag across any chart to zoom in.</p>
+    </header>
+
+    <section id="compute" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Training compute</h2></div>
+        <p class="section-sub">The computing power used to train each notable AI model, on a log scale: each gridline is ten times the one below.</p>
+      </div>
+      <label class="major-toggle compute-toggle"><input type="checkbox" id="compute-all" checked> Show all notable models, not just frontier</label>
+      <figure class="figure">
+        <figcaption class="chart-head"><h3>Training compute (FLOP)</h3><span class="chart-meta" id="compute-meta"></span></figcaption>
+        <div id="compute-fig"></div>
+        <p class="note">Epoch AI estimates; many recent frontier models have no public estimate, so the record may be higher. Source <span id="compute-src"></span>.</p>
+      </figure>
+    </section>
+
+    <section id="horizon" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>How long a task AI agents can do</h2></div>
+        <p class="section-sub">The length of software task, measured in human working time, that each model completes on its own half the time.</p>
+      </div>
+      <figure class="figure">
+        <figcaption class="chart-head"><h3>50% task horizon</h3><span class="chart-meta" id="horizon-meta"></span></figcaption>
+        <div id="horizon-fig"></div>
+        <p class="note">METR Time Horizon 1.1. Tasks are well-specified software work; METR says horizons above ~16 hours can't yet be measured reliably. Source <span id="horizon-src"></span>.</p>
+      </figure>
+    </section>
+
+    <section id="cost" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Cost to train</h2></div>
+        <p class="section-sub">Estimated compute cost of training frontier models, in 2023 dollars.</p>
+      </div>
+      <figure class="figure">
+        <figcaption class="chart-head"><h3>Training cost (2023 USD)</h3><span class="chart-meta" id="cost-meta"></span></figcaption>
+        <div id="cost-fig"></div>
+        <p class="note">Epoch AI estimates of hardware and energy cost for the final training run; excludes research, staff and data. Source <span id="cost-src"></span>.</p>
+      </figure>
+    </section>
+
+    <section id="cadence" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Release cadence</h2></div>
+        <p class="section-sub">Time between flagship model releases from any major lab.</p>
+      </div>
+      <figure class="figure">
+        <figcaption class="chart-head"><h3>Time between frontier model releases</h3></figcaption>
+        <div id="release-fig"></div>
+      </figure>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Out in the world</h2></div>
+        
+      </div>
+      <div class="mini-grid" id="small-series"></div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="data/series.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

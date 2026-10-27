@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For you · Tracking the Frontier</title>
+  <meta name="description" content="What AI can do for you today, each use paired with its catch, plus stories of hope and caution from around the world.">
+  <meta property="og:title" content="For you · Tracking the Frontier">
+  <meta property="og:description" content="What AI can do for you today, each use paired with its catch, plus stories of hope and caution from around the world.">
+  <meta property="og:url" content="https://trackingthefrontier.com/for-you.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 26 C10 25 16 20 20 12 S27 4 30 4' fill='none' stroke='%23b9441a' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var t = localStorage.getItem("ttf-theme"); if (t) document.documentElement.dataset.theme = t;
+      var l = localStorage.getItem("ttf-level"); if (l) document.documentElement.dataset.level = l;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="for-you" data-root="">
+  <div id="shell-top"></div>
+  <main class="wrap">
+    <header class="page-head">
+      <h1>What's in it for you</h1>
+      <p>Everyday uses of AI around the world. Each comes with its catch.</p>
+    </header>
+
+    <section id="apps" class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Everyday uses</h2></div>
+        
+      </div>
+      <div class="filters">
+        <div class="filter-row"><span class="filter-label">Area</span><div class="chips" id="app-area-chips"></div></div>
+        <div class="filter-row"><span class="filter-label">Where</span><div class="chips" id="app-region-chips"></div></div>
+      </div>
+      <div class="app-list" id="app-list"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>Field notes</h2><span class="balance" id="story-balance" aria-live="polite"></span></div>
+        <p class="section-sub">Real stories, chosen in pairs: for each hopeful one, a cautionary one.</p>
+      </div>
+      <div class="story-list" id="story-list"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head-row"><h2>What you can do</h2></div>
+        
+      </div>
+      <div class="tips">
+        <div><h3>Try this today</h3><ol id="tips-use"></ol></div>
+        <div><h3>Protect yourself</h3><ol id="tips-protect"></ol></div>
+      </div>
+    </section>
+  </main>
+  <div id="shell-bottom"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
